@@ -710,3 +710,8 @@
 - Place: Seattle, Washington
 - Bio: High School Student | Linux Enthusiast
 - GitHub: [akimoi0](https://github.com/akimoi0)
+
+#### Name: [Amber](https://github.com/squidink-rgb)
+- Place: Wisconsin, USA
+- Bio: Newbie looking to gain new skills
+- GitHub: [squidink-rgb](https://github.com/squidink-rgb) 
